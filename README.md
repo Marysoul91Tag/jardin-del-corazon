@@ -1,25 +1,44 @@
 # 🌸 Jardín del Corazón
 
-> No es una página web.
-
-Es un recorrido.
-
-Un regalo de cumpleaños.
-
-Y también el proyecto con el que aprendí HTML, CSS y JavaScript.
+> *"No todos los jardines florecen en la tierra.
+> Algunos florecen en la memoria."*
 
 ---
 
-Construido con:
+## 🌿 Acerca del proyecto
 
-🌸 HTML
+Jardín del Corazón es un regalo de cumpleaños construido con HTML, CSS y JavaScript.
 
-🌸 CSS
+Su propósito no es únicamente contar una historia.
 
-🌸 JavaScript
+Es invitar a recorrerla.
 
 ---
 
-Hecho con mucho cariño.
+## 🌸 Tecnologías
 
-— Rubisol
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## 📱 Diseño
+
+✔ Responsive
+
+✔ Optimizado para móviles
+
+✔ Optimizado para escritorio
+
+---
+
+## 🌙 Estado del proyecto
+
+🚧 En desarrollo
+
+---
+
+## 🌸 Autora
+
+Rubisol
