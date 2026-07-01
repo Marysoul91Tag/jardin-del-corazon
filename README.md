@@ -35,7 +35,7 @@ Es invitar a recorrerla.
 
 ## 🌙 Estado del proyecto
 
-🚧 En desarrollo
+🌱 Plantando el jardín...
 
 ---
 
